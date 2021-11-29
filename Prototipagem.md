@@ -1,5 +1,7 @@
-## Nome 
+## Nome e Proposito
 Meu Ingresso
+
+
 
 ## Business Case
 Antes da Pandemia do COVID-19 diversas pessoas compravam seus ingressos no próprio local, esperando em uma fila. Durante a pandemia houve um aumento no número de compras online o que se tornou um costume para alguns consumidores. Meu Ingresso tem a proposta de tirar o consumidor da fila e facilitar a compra, por meio da venda online.
