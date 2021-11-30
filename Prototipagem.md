@@ -10,8 +10,8 @@ Antes da Pandemia do COVID-19 diversas pessoas compravam seus ingressos no próp
 Primeiro o usuário se cadastra ou entra em sua conta já cadastrada. Depois ele escolhe o evento que deseja comprar o ingresso. E no final o usuário realiza o processo de compra do ingresso e recebe ele em algum dos formatos disponíveis.
 
 ## Entidades
--
--
+- Cliente
+- Empresário/Cinema
 -
 -
 
@@ -19,5 +19,10 @@ Primeiro o usuário se cadastra ou entra em sua conta já cadastrada. Depois ele
 - Manutenção de Eventos(CRUD)
 - Manutenção da Compra(CRUD)
 - Gerar Ingresso
+- Revenda de Ingresso
+- Consulta de Eventos
+- Compra de Alimentos (?)
+- Avaliação de Eventos
+- Manutenção de Cadastro
 
 ## Telas em HTML
