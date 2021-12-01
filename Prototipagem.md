@@ -23,7 +23,7 @@ Primeiramente, o cliente entraria em sua conta ou se cadastraria. Após isso, o 
 - Consulta de Eventos
 - Adicionar ao Carrinho
 
-Total de: 19 casos de uso
+Total: 19 casos de uso
 
 ## Telas em HTML
 - Tela inicial
