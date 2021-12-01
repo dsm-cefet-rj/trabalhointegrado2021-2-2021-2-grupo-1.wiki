@@ -1,28 +1,27 @@
 ## Nome e Proposito
-Meu Ingresso
-
-
+Meu Ingresso — Realizar vendas, revendas e compras de ingressos de forma online, com segurança e velocidade.
 
 ## Business Case
-Antes da Pandemia do COVID-19 diversas pessoas compravam seus ingressos no próprio local, esperando em uma fila. Durante a pandemia houve um aumento no número de compras online o que se tornou um costume para alguns consumidores. Meu Ingresso tem a proposta de tirar o consumidor da fila e facilitar a compra, por meio da venda online.
+Com o advento da tecnologia e o mundo online, as pessoas que buscam uma forma de entreterimento recorrem a sites para comprar seus ingressos motivadas pela velocidade de atendimento. De tal forma, o Meu Ingresso foi criado para realizar venda de ingressos para eventos, mas além de fornecer uma plataforma para as empresas venderem seus ingressos, o Meu Ingresso também possibilita as pessoas a revenderem seus ingressos. Sabemos que imprevistos acontecem e algumas pessoas ficam impossibilitadas de irem a tal evento tão sonhado que compraram o ingresso com meses de antecedência, com isso, uma das maneiras para recuperar o dinheiro gasto é por meio da revenda. Por isso, o Meu Ingresso ajuda as empresas e as pessoas a venderem seus ingressos de eventos para fãs, que estão procurando ingressos esgotados ou com preços melhores. Tudo isso de forma fácil, rápida e segura.
 
 ## Processo de Negócio Principal
-Primeiro o usuário se cadastra ou entra em sua conta já cadastrada. Depois ele escolhe o evento que deseja comprar o ingresso. E no final o usuário realiza o processo de compra do ingresso e recebe ele em algum dos formatos disponíveis.
+Primeiramente, o cliente entraria em sua conta ou se cadastria. Após isso, o cliente escolheria um evento que desejaria comprar o ingresso, realizaria a compra e então receberia o ingresso em alguns dos formatos disponíveis. Por outro lado, para a venda, a pessoa jurídica ou física se cadastraria ou entraria em sua conta, logo após, cadastraria o evento que desejaria vender o ingresso, com isso, o ingresso do evento ficaria disponível para os clientes comprarem, se a venda for bem sucedida, o valor será depositado na conta do usuário.
 
 ## Entidades
 - Cliente
-- Empresário/Cinema
--
--
+- Empresas/Vendedor
+- Eventos
 
 ## Casos de Uso
-- Manutenção de Eventos(CRUD)
-- Manutenção da Compra(CRUD)
+- Manutenção de Eventos (CRUD)
+- Manutenção de Cadastro (CRUD)
+- Manutenção da Compra (CRUD)
+- Avaliação de Eventos (CRUD)
 - Gerar Ingresso
-- Revenda de Ingresso
 - Consulta de Eventos
-- Compra de Alimentos (?)
-- Avaliação de Eventos
-- Manutenção de Cadastro
 
 ## Telas em HTML
+- Tela inicial
+- Tela de eventos de determinada categoria
+- Tela de pagamento
+- Tela dos ingressos comprados
