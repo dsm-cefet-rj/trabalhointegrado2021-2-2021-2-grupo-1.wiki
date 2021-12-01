@@ -11,6 +11,9 @@ Primeiramente, o cliente entraria em sua conta ou se cadastraria. Após isso, o 
 - Cliente
 - Empresas/Vendedor
 - Eventos
+- Ingressos
+- Compra de ingressos
+- Venda de ingressos
 
 ## Casos de Uso
 - Manutenção de Eventos (CRUD)
@@ -19,6 +22,7 @@ Primeiramente, o cliente entraria em sua conta ou se cadastraria. Após isso, o 
 - Avaliação de Eventos (CRUD)
 - Gerar Ingresso
 - Consulta de Eventos
+- Adicionar ao Carrinho
 
 ## Telas em HTML
 - Tela inicial
