@@ -8,8 +8,7 @@ Com o advento da tecnologia e o mundo online, as pessoas que buscam uma forma de
 Primeiramente, o cliente entraria em sua conta ou se cadastraria. Após isso, o cliente escolheria um evento que desejaria comprar o ingresso, realizaria a compra e então receberia o ingresso em alguns dos formatos disponíveis. Por outro lado, para a venda, a pessoa jurídica ou física se cadastraria ou entraria em sua conta, logo após, cadastraria o evento que desejaria vender o ingresso, com isso, o ingresso do evento ficaria disponível para os clientes comprarem, se a venda for bem sucedida, o valor será depositado na conta do usuário.
 
 ## Entidades
-- Cliente
-- Empresas/Vendedor
+- Usuário
 - Eventos
 - Ingressos
 - Compra de ingressos
