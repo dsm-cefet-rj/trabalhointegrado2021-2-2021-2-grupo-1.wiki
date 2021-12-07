@@ -20,7 +20,7 @@
 |Cancelar Venda do Ingresso||||**D**||
 |Colocar no Carrinho||||**RU**|**C**|
 |Ver Carrinho|||||**R**|
-|Realizar compra Ingresso||||**R U**|**U**|
+|Realizar compra Ingresso|**C**|||**R U**|**U**|
 |Cancelar Compra do Ingresso||||**R U**|**D**|
 |Ver Historico de Transações|**R**|||**R**|**R**|
 |Ver meus ingressos|**R**|**R**|**R**|||
@@ -63,6 +63,7 @@
 1. Colocar no carrinho
 1. Ver carrinho
 1. Realizar compra do ingresso
+1. Ver meus ingressos
 1. Criar Conta
 1. Visualizar Conta
 1. Modificar Eventos
