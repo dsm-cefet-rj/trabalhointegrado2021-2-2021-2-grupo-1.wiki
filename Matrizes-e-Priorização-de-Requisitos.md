@@ -46,16 +46,31 @@
 |Cancelar Venda do Ingresso|**X**|**X**|
 |Colocar no Carrinho||**X**|
 |Ver Carrinho||**X**|
-|Realizar compra Ingresso||**X**|
+|Realizar compra do Ingresso||**X**|
 |Cancelar Compra do Ingresso||**X**|
-|Ver Historico de Transações|**X**|**X**|
+|Ver Histórico de Transações|**X**|**X**|
 
 ## Priorização de Requisitos
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
+1.Criar eventos
+2.Mostrar eventos
+3.Registrar dados do ingresso
+4.Mostrar dados do ingresso
+5.Criar anúncio de venda
+6.Mostrar anúncio de venda
+7.Colocar no carrinho
+8.Ver carrinho
+9.Realizar compra do ingresso
+10.Criar Conta
+11.Visualizar Conta
+12.Modificar Eventos
+13.Deletar Eventos
+14.Modificar dados do ingresso
+15.Deletar dados do ingresso
+16.Atualizar venda do ingresso
+17.Cancelar venda do ingresso
+18.Cancelar compra do ingresso
+19.Atualizar conta
+20.Ver histórico de transações
+21.Avaliar eventos
+22.Deletar Conta
