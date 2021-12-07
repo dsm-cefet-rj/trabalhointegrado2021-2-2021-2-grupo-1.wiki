@@ -52,25 +52,25 @@
 
 ## Priorização de Requisitos
 
-* 1.Criar eventos
-* 2.Mostrar eventos
-* 3.Registrar dados do ingresso
-* 4.Mostrar dados do ingresso
-* 5.Criar anúncio de venda
-* 6.Mostrar anúncio de venda
-* 7.Colocar no carrinho
-* 8.Ver carrinho
-* 9.Realizar compra do ingresso
-* 10.Criar Conta
-* 11.Visualizar Conta
-* 12.Modificar Eventos
-* 13.Deletar Eventos
-* 14.Modificar dados do ingresso
-* 15.Deletar dados do ingresso
-* 16.Atualizar venda do ingresso
-* 17.Cancelar venda do ingresso
-* 18.Cancelar compra do ingresso
-* 19.Atualizar conta
-* 20.Ver histórico de transações
-* 21.Avaliar eventos
-* 22.Deletar Conta
+1. Criar eventos
+1. Mostrar eventos
+1. Registrar dados do ingresso
+1. Mostrar dados do ingresso
+1. Criar anúncio de venda
+1. Mostrar anúncio de venda
+1. Colocar no carrinho
+1. Ver carrinho
+1. Realizar compra do ingresso
+1. Criar Conta
+1. Visualizar Conta
+1. Modificar Eventos
+1. Deletar Eventos
+1. Modificar dados do ingresso
+1. Deletar dados do ingresso
+1. Atualizar venda do ingresso
+1. Cancelar venda do ingresso
+1. Cancelar compra do ingresso
+1. Atualizar conta
+1. Ver histórico de transações
+1. Avaliar eventos
+1. Deletar Conta
