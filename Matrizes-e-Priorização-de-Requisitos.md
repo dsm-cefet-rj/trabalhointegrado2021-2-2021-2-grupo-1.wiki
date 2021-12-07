@@ -23,6 +23,7 @@
 |Realizar compra Ingresso||||**R U**|**U**|
 |Cancelar Compra do Ingresso||||**R U**|**D**|
 |Ver Historico de Transações|**R**|||**R**|**R**|
+|Ver meus ingressos|**R**|**R**|**R**|||
 
 ## Matriz Perfil X Funcionalidades
 |/|EVENTOS|USUARIOS|
@@ -49,6 +50,7 @@
 |Realizar compra do Ingresso||**X**|
 |Cancelar Compra do Ingresso||**X**|
 |Ver Histórico de Transações|**X**|**X**|
+|Ver Meus Ingressos||**X**|
 
 ## Priorização de Requisitos
 
