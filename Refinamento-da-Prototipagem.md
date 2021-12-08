@@ -26,7 +26,7 @@
 |Ver meus ingressos|**R**|**R**|**R**|||
 
 ## Matriz Perfil X Funcionalidades
-|/|EVENTOS|USUARIOS|
+|/|EMPRESAS|USUARIOS|
 |-|-|-|
 |Criar Conta|**X**|**X**|
 |Visualizar Conta|**X**|**X**|
