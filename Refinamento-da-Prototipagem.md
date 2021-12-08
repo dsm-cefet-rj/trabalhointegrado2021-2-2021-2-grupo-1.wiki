@@ -14,19 +14,19 @@
 |Mostrar Dados do Ingresso|||**R**|||
 |Modificar Dados do Ingresso|||**U**|||
 |Deletar Dados do Ingresso|||**D**|||
-|Criar Anúncio de Venda||**R**|**R**|**C**||
-|Mostrar ingressos a venda||||**R**||
+|Criar Anúncio de Venda|**R**|**R**|**R**|**C**||
+|Mostrar ingressos à venda||||**R**||
 |Atualizar Venda do Ingresso||||**U**||
 |Cancelar Venda do Ingresso||||**D**||
 |Colocar no Carrinho||||**RU**|**C**|
 |Ver Carrinho|||||**R**|
 |Realizar compra Ingresso|**C**|||**R U**|**U**|
 |Cancelar Compra do Ingresso||||**R U**|**D**|
-|Ver Historico de Transações|**R**|||**R**|**R**|
+|Ver Histórico de Transações|**R**|||**R**|**R**|
 |Ver meus ingressos|**R**|**R**|**R**|||
 
 ## Matriz Perfil X Funcionalidades
-|/|EMPRESAS|USUARIOS|
+|/|EMPRESAS|PESSOA|
 |-|-|-|
 |Criar Conta|**X**|**X**|
 |Visualizar Conta|**X**|**X**|
@@ -42,7 +42,7 @@
 |Modificar Dados do Ingresso|**X**||
 |Deletar Dados do Ingresso|**X**||
 |Criar Anúncio de Venda|**X**|**X**|
-|Mostrar ingressos a venda|**X**|**X**|
+|Mostrar ingressos à Venda|**X**|**X**|
 |Atualizar Venda do Ingresso|**X**|**X**|
 |Cancelar Venda do Ingresso|**X**|**X**|
 |Colocar no Carrinho||**X**|
