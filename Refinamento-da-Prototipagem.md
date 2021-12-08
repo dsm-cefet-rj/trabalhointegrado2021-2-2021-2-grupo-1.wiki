@@ -9,7 +9,7 @@
 |Mostrar Eventos||**R**||||
 |Modificar Eventos||**U**||||
 |Deletar Eventos||**D**||||
-|Avaliar Eventos||**C R U**|**C R U**|||
+|Avaliar Eventos||**C R U**||||
 |Registrar Dados do Ingresso||**R**|**C**|||
 |Mostrar Dados do Ingresso|||**R**|||
 |Modificar Dados do Ingresso|||**U**|||
