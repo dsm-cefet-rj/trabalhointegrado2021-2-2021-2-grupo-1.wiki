@@ -1,5 +1,5 @@
 ## Matriz CRUD
-|/|USUARIO|EVENTO|INGRESSOS|VENDA|COMPRA|
+|/|USUÁRIO|EVENTO|INGRESSOS|VENDA|COMPRA|
 |-|-|-|-|-|-|
 |Criar Conta|**C**|||||
 |Visualizar Conta|**R**|||||
@@ -54,26 +54,26 @@
 
 ## Priorização de Requisitos
 
-1. Criar eventos
-1. Mostrar eventos
-1. Registrar dados do ingresso
-1. Mostrar dados do ingresso
-1. Criar anúncio de venda
-1. Mostrar anúncio de venda
-1. Colocar no carrinho
-1. Ver carrinho
-1. Realizar compra do ingresso
-1. Ver meus ingressos
+1. Criar Eventos
+1. Mostrar Eventos
+1. Registrar Dados do Ingresso
+1. Mostrar Dados do Ingresso
+1. Criar Anúncio de Venda
+1. Mostrar Anúncio de Venda
+1. Colocar no Carrinho
+1. Ver Carrinho
+1. Realizar Compra do Ingresso
+1. Ver Meus Ingressos
 1. Criar Conta
 1. Visualizar Conta
 1. Modificar Eventos
 1. Deletar Eventos
-1. Modificar dados do ingresso
-1. Deletar dados do ingresso
-1. Atualizar venda do ingresso
-1. Cancelar venda do ingresso
-1. Cancelar compra do ingresso
-1. Atualizar conta
-1. Ver histórico de transações
-1. Avaliar eventos
+1. Modificar Dados do Ingresso
+1. Deletar Dados do Ingresso
+1. Atualizar Venda do Ingresso
+1. Cancelar Venda do Ingresso
+1. Cancelar Compra do Ingresso
+1. Atualizar Conta
+1. Ver Histórico de Transações
+1. Avaliar Eventos
 1. Deletar Conta
