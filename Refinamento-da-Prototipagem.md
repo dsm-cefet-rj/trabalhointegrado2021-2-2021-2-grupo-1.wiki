@@ -15,7 +15,7 @@
 |Modificar Dados do Ingresso|||**U**|||
 |Deletar Dados do Ingresso|||**D**|||
 |Criar Anúncio de Venda|**R**|**R**|**R**|**C**||
-|Mostrar ingressos à venda||||**R**||
+|Mostrar ingressos à Venda||||**R**||
 |Atualizar Venda do Ingresso||||**U**||
 |Cancelar Venda do Ingresso||||**D**||
 |Colocar no Carrinho||||**RU**|**C**|
