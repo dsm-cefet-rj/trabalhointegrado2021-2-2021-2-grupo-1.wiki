@@ -78,9 +78,9 @@
 1. Avaliar Eventos
 1. Deletar Conta
 
-##Relação Entidades x Integrantes
+## Relação Integrantes x Entidades
 
-*Sérgio – Venda
-*Lucas – Compra
-*Issamu – Ingresso
-*Eventos - Thales
+* Sérgio – Venda
+* Lucas – Compra
+* Issamu – Ingresso
+* Thales - Evento
