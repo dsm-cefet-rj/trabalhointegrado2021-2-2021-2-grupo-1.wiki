@@ -80,7 +80,7 @@
 
 ## Relação Integrantes x Entidades
 
-* Sérgio – Venda
-* Lucas – Compra
-* Issamu – Ingresso
+* Sérgio - Venda
+* Lucas - Compra
+* Issamu - Ingresso
 * Thales - Evento
