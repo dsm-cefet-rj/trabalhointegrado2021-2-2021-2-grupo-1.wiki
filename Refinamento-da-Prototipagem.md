@@ -77,3 +77,10 @@
 1. Ver Histórico de Transações
 1. Avaliar Eventos
 1. Deletar Conta
+
+##Relação Entidades x Integrantes
+
+*Sérgio – Venda
+*Lucas – Compra
+*Issamu – Ingresso
+*Eventos - Thales
