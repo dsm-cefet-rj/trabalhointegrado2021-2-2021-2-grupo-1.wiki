@@ -2,7 +2,7 @@
 Meu Ingresso — Realizar vendas, revendas e compras de ingressos de forma online, com segurança e velocidade.
 
 # EAP
-![EAP](https://drive.google.com/file/d/1FJaMjFSWAW4hLBbkXA36R9zCyPwh3wp9/view?usp=sharing)
+![EAP](https://ibb.co/41CmvRs)
 
 # Cronograma
 ![Cronograma](https://drive.google.com/file/d/1ePLqzGqNw9AFPc1DhD80WB7Q5-cNX_8d/view?usp=sharing)
