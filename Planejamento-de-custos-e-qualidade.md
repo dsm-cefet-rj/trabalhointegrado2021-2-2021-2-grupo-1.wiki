@@ -71,3 +71,6 @@
 4. Verificar se o código atende aos requisitos da fase do projeto;
 > 4.1 Se não atender, os requisitos do projeto são revisados e o código é refeito, o ciclo volta à parte de escrita;
 5. Se ambas as condições forem satisfeitas, a fase termina e a próxima é iniciada.
+
+- Cada fase durará em média 5 dias, e 2 dias para riscos. Pelo menos um membro da equipe de programação (PSW) ficará responsável por fazer os testes, e os gerentes do projeto (grupo de GPTI) ficarão responsáveis por avaliar.
+- Semanalmente, serão feitas reuniões via chamada ou chat no canal do grupo no Teams, para poder acompanhar o andamento e se as fases estão sendo concluídas.
