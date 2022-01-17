@@ -1,6 +1,8 @@
 # Orçamento do projeto
 ![Orçamento](https://github.com/FlavioAlm/Trabalho-GEPROJ/blob/main/Orcamento.png)
 
+[clique aqui para ver o orçamento do Projeto](https://docs.google.com/spreadsheets/d/1f_rc01efmxjx1kgW6R108LDMO-pEMcUheHpBDcP0vcI/edit#gid=996693204)
+
 
 # Plano de qualidade
 
