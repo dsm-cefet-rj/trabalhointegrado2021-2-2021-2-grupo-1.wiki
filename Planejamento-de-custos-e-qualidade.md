@@ -49,16 +49,14 @@
 # Plano de qualidade
 
 **Metas de qualidade:**
-- Ter poucos erros, e que não atrapalhem o funcionamento do sistema (ambos);
-- Seguir o tempo estipulado (ambos);
-- Seguir os requisitos e necessidades do projeto (ambos);
-- Produto de acordo com a política da empresa (ambos);
-- Todas as páginas do site existirem e funcionarem (ambos);
-- Backend funcionar com o frontend (ambos);
-- Perfil de cliente e vendedor (ambos);
-- Transações e login funcionando bem (ambos);
-- Possibilidade do cliente vender seu ingresso antes do evento começar (ambos);
-- Seguir as leis e normas para transações bancárias e segurança de dados (ambos).
+- Ter poucos erros, e que não atrapalhem o funcionamento do sistema;
+- Seguir o tempo estipulado;
+- Seguir os requisitos e necessidades do projeto;
+- Todas as páginas do site existirem e funcionarem;
+- Backend funcionar com o frontend;
+- Perfil de cliente e vendedor;
+- Transações e login funcionando;
+- Possibilidade do cliente revender seu ingresso;
 
 **Diagrama de atividades das fases do projeto**
 
@@ -73,4 +71,4 @@
 5. Se ambas as condições forem satisfeitas, a fase termina e a próxima é iniciada.
 
 - Cada fase durará em média 5 dias, e 2 dias para riscos. Pelo menos um membro da equipe de programação (PSW) ficará responsável por fazer os testes, e os gerentes do projeto (grupo de GPTI) ficarão responsáveis por avaliar.
-- Semanalmente, serão feitas reuniões via chamada ou chat no canal do grupo no Teams, para poder acompanhar o andamento e se as fases estão sendo concluídas.
+- Semanalmente, serão feitas reuniões via chamada no canal do grupo no Teams, para poder acompanhar o andamento e se as fases estão sendo concluídas.
