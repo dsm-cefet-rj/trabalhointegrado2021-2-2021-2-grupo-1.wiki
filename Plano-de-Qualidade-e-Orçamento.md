@@ -17,7 +17,7 @@
 1. Escrever código: escrever as partes separadamente;
 2. Implementar código: sincronizar as partes ao repositório;
 3. Realizar testes: para ver se funciona;
-  3.1 Se houver erros, eles são identificados e corrigidos, e o ciclo volta à parte de implementação;
+> 3.1 Se houver erros, eles são identificados e corrigidos, e o ciclo volta à parte de implementação;
 4. Verificar se o código atende aos requisitos da fase do projeto;
-  4.1 Se não atender, os requisitos do projeto são revisados e o código é refeito, o ciclo volta à parte de escrita;
+> 4.1 Se não atender, os requisitos do projeto são revisados e o código é refeito, o ciclo volta à parte de escrita;
 5. Se ambas as condições forem satisfeitas, a fase termina e a próxima é iniciada.
