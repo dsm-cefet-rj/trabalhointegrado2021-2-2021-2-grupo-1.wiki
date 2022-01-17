@@ -1,8 +1,33 @@
 # Orçamento do projeto
-![Orçamento](https://github.com/FlavioAlm/Trabalho-GEPROJ/blob/main/Orcamento.png)
+
+| Projeto Ingresso	|Dias	|Custo |	% de Conclusão|
+| ------------ | ------------ | ------------ | ------------ | 
+|**1 - Definição do Conceito**|	7|	 R$ 2.000,55| 	100%
+|Brainstorm de ideias|	1	| R$ 500,00 |	100%
+|Levantamento de Requisitos|	1	| R$ 300,00| 	100%
+|Avaliação das Ideias|	2|	 R$ 200,55 	|100%
+|Desenvolvimento do Business Case|	2|	 R$ 600,00 |	100%
+|Verificação se o Projeto é Viável|	1|	 R$ 400,00| 	100%
+|**2 - Desenvolvimento Front-End**	|32	 |R$ 2.650,50 	|100%
+|"Desenvolvimento do Protótipos E Software"	|3|	 R$ 300,00 |	100%
+|"Processo de Estilização Responsividade"|	5|	 R$ 500,50| 	100%
+|Componetização das Telas|	7	 |R$ 300,00 |	100%
+|Implementação das telas |	7	 |R$ 400,00| 	100%
+|React |	4	 |R$ 350,00 	|100%
+|Carga no Back-End Mockado|	4	 |R$ 400,00 |	100%
+|Documentação|	3	 |R$ 400,00 	|100%
+|**3 - Desenvolvimento Back-End**|	24|	 R$ 2.050,00| 	23%
+|NodeJS	|10	 |R$ 600,00 	|35%
+|MongoDB	|7	 |R$ 450,00 	|35%
+|Autenticação e Controle de Acesso| 	7|	 R$ 550,00 |	20%
+|Documentação de API Rest	|7	 |R$ 450,00 	|0%
+|**4 - Testes e Integração**	|13	| R$ 2.700,00 |	0%
+|Testes| 	5	| R$ 800,00 	0%
+|Correção de Erros|	5 |	 R$ 900,00 	|0%
+|Relatório Final|	3|	 R$ 1.000,00 | 	0%
+|**TOTAL**	|76|	** R$ 9.401,05**| 	
 
 [clique aqui para ver o orçamento do Projeto](https://docs.google.com/spreadsheets/d/1f_rc01efmxjx1kgW6R108LDMO-pEMcUheHpBDcP0vcI/edit#gid=996693204)
-
 
 # Plano de qualidade
 
