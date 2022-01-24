@@ -16,7 +16,7 @@ https://docs.google.com/spreadsheets/d/1Wt_mqCXqBV6v3MAyBXwhxq81C6QTx6xGz5OvA7Cg
 Na análise e planejamento dos Impactos dos Riscos, elaboramos a seguinte planilha:
 https://docs.google.com/spreadsheets/d/1Wt_mqCXqBV6v3MAyBXwhxq81C6QTx6xGz5OvA7CgqeM/edit#gid=1728664709
 
-## 3.3 Análise Quantitativa
+## 3.3 Análise Qualitativa
 
-Na análise quantitativa dos Riscos, elaboramos a seguinte planilha:
+Na análise Qualitativa dos Riscos, elaboramos a seguinte planilha:
 https://docs.google.com/spreadsheets/d/1Wt_mqCXqBV6v3MAyBXwhxq81C6QTx6xGz5OvA7CgqeM/edit#gid=1728664709
