@@ -1,7 +1,11 @@
-** texto em produção **
 ## 1 Planejamento de Comunicações
+** texto em produção **
+** texto em produção **
+
 
 ## 2 Planejamento das partes interessadas
+** texto em produção **
+** texto em produção **
 
 ## 3.1 EAR - estrutura analítica dos riscos
 Na análise da estrutura dos riscos, elaboramos a seguinte planilha:
