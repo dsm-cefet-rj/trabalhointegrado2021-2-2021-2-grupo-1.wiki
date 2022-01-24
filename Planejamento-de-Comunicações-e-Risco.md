@@ -33,3 +33,8 @@ https://docs.google.com/spreadsheets/d/1Wt_mqCXqBV6v3MAyBXwhxq81C6QTx6xGz5OvA7Cg
 
 Na análise Qualitativa dos Riscos, elaboramos a seguinte planilha:
 https://docs.google.com/spreadsheets/d/1Wt_mqCXqBV6v3MAyBXwhxq81C6QTx6xGz5OvA7CgqeM/edit#gid=1728664709
+
+## 3.4 Análise Quantitativa
+
+Na análise Quantitativados Riscos, elaboramos a seguinte planilha:
+https://docs.google.com/spreadsheets/d/1Wt_mqCXqBV6v3MAyBXwhxq81C6QTx6xGz5OvA7CgqeM/edit#gid=1728664709
