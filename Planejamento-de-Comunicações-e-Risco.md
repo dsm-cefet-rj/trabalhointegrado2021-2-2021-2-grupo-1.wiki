@@ -1,11 +1,12 @@
 ## 1 Planejamento de Comunicações
-* Planejamento de comunicação das partes interessadas:
-1. Gerentes de projetos e Equipe Dev: Mensagens e reuniões via Teams, focada em atualizar o andamento do projeto, a princípio, sem necessidade de formalidade.
-2. Investidores: Reuniões formais para atualização do projeto ou decisões de rumo via Teams.
-3. Promotores/Produtores de eventos e parceiros: Pesquisas de interesses por meio de formulários, ou reuniões formais para alinhamento;
-4. Clientes: Pesquisa de interesses via formulário.
+Planejamento de comunicação:
+1. Atualização de projeto: 
+> - Desenvolvedores e gerentes de projeto: reuniões por chamada, vídeo da tela gravado e postado. Plataforma: Teams.
+> - Gerentes de projeto e Diogo: compartilhamento de tela durante reunião.
+2. Dúvidas:
+> - Feitas por meio de chat ou postagem no canal. Plataforma: Teams.
 
-* O gerenciamento das comunicações será feito por meio da tabela: [Ver tabela de Gerenciamento das comunicações](https://docs.google.com/spreadsheets/d/1RWUudVIzs9Zl5_Sb-9CAF0AhVik2lSUABvGY5WLgXzE/edit?usp=sharing).
+Veja o [Report de Comunicações](https://docs.google.com/spreadsheets/d/1yHXzI917Xob-J0WfyqVr8wO7USdWWjKczZU630gByTI/edit?usp=sharing)
 
 ## 2 Planejamento das partes interessadas
 Matriz de avaliação de Partes Interessadas: [Clique aqui](https://docs.google.com/spreadsheets/d/1RWUudVIzs9Zl5_Sb-9CAF0AhVik2lSUABvGY5WLgXzE/edit?usp=sharing)
